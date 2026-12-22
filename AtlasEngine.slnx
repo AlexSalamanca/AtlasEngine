@@ -1,7 +1,7 @@
 <Solution>
   <Configurations>
     <Platform Name="x64" />
-    <Platform Name="x86" />
   </Configurations>
-  <Project Path="AtlasEngine/AtlasEngine.vcxproj" />
+  <Project Path="AtlasEngine/AtlasEngine.vcxproj" Id="49e15a5f-c0f5-40f0-bb49-2085344b1f4c" />
+  <Project Path="Sandbox/Sandbox.vcxproj" Id="4de48f99-8f9c-4eca-a7bc-81f61ca18aed" />
 </Solution>
