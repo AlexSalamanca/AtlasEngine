@@ -4,7 +4,8 @@
 
 #include <stdio.h>
 
-#include "..\Code\Header\Application.h"
+#include "Header/Application.h"
+#include "Header/Log.h"
 
 // --- Entry Point ---
 #include "Header/EntryPoint.h"

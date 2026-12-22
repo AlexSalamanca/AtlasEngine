@@ -15,9 +15,11 @@
     <ClInclude Include="Code\Header\Application.h" />
     <ClInclude Include="Code\Header\Core.h" />
     <ClInclude Include="Code\Header\EntryPoint.h" />
+    <ClInclude Include="Code\Header\Log.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Code\Source\Application.cpp" />
+    <ClCompile Include="Code\Source\Log.cpp" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
@@ -67,6 +69,8 @@
       <PreprocessorDefinitions>AT_PLATFORM_WINDOWS;AT_BUILD_DLL;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(SolutionDir)AtlasEngine\vendor\spdlog\include;</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -85,6 +89,8 @@
       <PreprocessorDefinitions>AT_PLATFORM_WINDOWS;AT_BUILD_DLL;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(SolutionDir)AtlasEngine\vendor\spdlog\include;</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
